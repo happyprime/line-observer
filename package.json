@@ -38,7 +38,7 @@
   "author": "Happy Prime",
   "license": "MIT",
   "devDependencies": {
-    "@happyprime/eslint-config": "^1.0.0",
+    "@happyprime/eslint-config": "^2.0.1",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^1.0.0",
     "@vitest/coverage-v8": "^4.0.18",
