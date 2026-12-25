@@ -43,7 +43,7 @@
     "@rollup/plugin-terser": "^1.0.0",
     "@vitest/coverage-v8": "^4.0.18",
     "jsdom": "^28.1.0",
-    "rollup": "^4.59.0",
+    "rollup": "^5.2.0",
     "terser": "^5.46.0",
     "vitest": "^4.0.18"
   },
